@@ -11,7 +11,8 @@ module.exports = defineConfig({
 
     use: {
         baseURL: 'https://parabank.parasoft.com',
-        headless: false,
+        //headless: false,
+        headless: true,
         screenshot: 'only-on-failure',
         video: 'retain-on-failure',
         trace: 'retain-on-failure',

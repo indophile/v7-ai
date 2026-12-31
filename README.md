@@ -103,3 +103,38 @@ Manual scenarios are documented in `test-cases/manual-test-cases.md` for validat
 - Tests reset the ParaBank demo database before execution so the `john/demo` account exists.
 - UI tests depend on the public demo site being available and responsive.
 - Some negative validation behavior is kept manual because the demo app does not consistently expose field-level validation messages.
+
+# v7-ai
+
+PAVITRA SINHA
+
+### UPGRADE
+<!--- ERROR #1 in UI Tests  
+
+Error: browserType.launch: Target page, context or browser has been closed
+
+Browser logs:
+[pid=34140][err] /home/codespace/.cache/ms-playwright/chromium-1223/chrome-linux64/chrome: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory
+--->
+sudo npx puppeteer browsers install chrome --install-deps
+
+<!---  New major version of npm available! 11.19.1 -> 12.2.3 --->
+npm install -g npm@12.2.3
+
+<!--- ERROR #2 in UI Tests
+
+Error: browserType.launch: Target page, context or browser has been closed
+
+Browser logs:
+
+╔════════════════════════════════════════════════════════════════════════════════════════════════╗
+║ Looks like you launched a headed browser without having a XServer running.                     ║
+║ Set either 'headless: true' or use 'xvfb-run <your-playwright-app>' before running Playwright. ║
+║                                                                                                ║
+║ <3 Playwright Team                                                                             ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+TO DO : Navigate to playwright.config.js
+
+Set headless: true
+--->

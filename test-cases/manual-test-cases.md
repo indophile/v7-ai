@@ -91,3 +91,34 @@ Steps:
 Expected result: The user cannot access the Transfer Funds page and is redirected to login or shown an authentication error.
 Priority: High
  
+## TC-009
+Test description: Login for previously registered user 
+Steps:
+  1. Open the ParaBank application.
+  2. Enter a valid username and password.
+  3. Click `Log In`.
+Expected result: Accounts Overview displayed
+Actual result: The username and password could not be verified.
+Priority: High
+
+## TC-010
+Test description: To verify whether a user has previously been registered
+Steps:
+  1. Open the ParaBank application.
+  2. Click `Register`.
+  3. Fill the Sign Up page with personal information.
+  4. Click `Register` Button.
+Expected result: For previously registered user, `This username already exists.`
+                  For new user, `Welcome <<username>> Your account was created successfully. You are now logged in.`
+Priority: High
+
+## TC-011
+Test description: Data Validation for sign-up for free instant online access
+Steps:
+  1. Open the ParaBank application.
+  2. Click `Register`.
+  3. Fill the Sign Up page with personal information.
+  4. Click `Register` Button.
+Expected result: Data for `Zip Code`,`Phone #` and `SSN` fields must be numeric.
+Actual result: Alphabets punched in for `Zip Code`,`Phone #` and `SSN` fields. No Error prompt.
+Priority: High
